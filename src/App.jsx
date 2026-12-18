@@ -11,7 +11,7 @@ export default function App() {
         <p><strong>Course:</strong> CNS 303 – Cloud Computing Fundamentals</p>
         <p><strong>Build Release:</strong> Release {APP_VERSION}</p>
         <span style={{ display: 'inline-block', marginTop: '14px', padding: '8px 18px', background: '#22c55e', color: '#052e16', fontWeight: 'bold', borderRadius: '20px' }}>
-          Pipeline Broken
+          Pipeline Active
         </span>
       </div>
     </div>
